@@ -1,3 +1,3 @@
 Welcome to the Face-of-all-Fates wiki!            [Face of all Fates](https://github.com/AlberniSecondary/Face-of-all-Fates)
 
-The game of Face of all Fates takes place in the year 2800 where the world has fallen into madness. The only city that still somewhat sane is the city of New New New Philidalphia (NNNP) or New Philidalphia for short. The only people to save the city of NNNP from the tyranny of the New Canadian Empire.
+The game of "Face of all Fates" takes place in the year 2800 where the world has fallen into madness. The only city that still somewhat sane is the city of New New New Philidalphia (NNNP) or New Philidalphia for short. The only people to save the city of NNNP from the tyranny of the New Canadian Empire.
